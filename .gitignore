@@ -1,0 +1,16 @@
+### IntelliJ IDEA ###
+out/
+
+### custom ignores ###
+# game and leaderboard data
+/saves
+# screenshots
+/screenshots
+# access data for saving progress to FTP server
+ProMarExO_FTP.properties
+# admin class for version management and file operations
+src/saving/Admin.java
+# batch file to start the exported project
+ProMarExO.bat
+# script to create desktop shortcut
+VerknuepfungErstellen.vbs

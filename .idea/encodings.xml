@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/src/Main.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/Field.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/Game.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/agriculture/Fence.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/general/FireFighter.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/general/Warehouse.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/general/paths/ConcretePath.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/general/paths/WoodChipsPath.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/Archer.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/ArcherCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/ArmoredArcher.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/ArmoredArcherCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/Bow.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/HuntingRifleCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/HuntingRifleUnit.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/IronArmor.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/PistolCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/PistolUnit.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/SpearCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/SpearUnit.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/Swordsman.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/military/SwordsmanCamp.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/obstacles/Stone32.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/resource/Glass.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/resource/Nail.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/resource/WoodChips.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/resource/WoodLogs.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/buildings/resource/WoodenPlanks.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/game/mechanics/Enchant.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Controls.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Drawer.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Helper.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Music.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/MusicSettings.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Tutorial.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/Window.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/BuildingBar.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/Campaign.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/Messaging.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/Runes.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/Scenarios.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/ShipTransport.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/actionField/Trading.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/create/TradeCreatePanel.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/create/TradeCreateWindow.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/create/TradeGetPanel.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/create/TradeGivePanel.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/view/TradeSelectPanel.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/managing/trade/view/TradeShowPanel.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/saving/Admin.java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/saving/StartWindow.java" charset="UTF-8" />
+  </component>
+</project>

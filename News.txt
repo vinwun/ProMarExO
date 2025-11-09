@@ -1,0 +1,101 @@
+V 1.3.0  -  09.11.2025
+- Content
+  - Schiff-Transport
+  - Dschungel
+- Anderes
+  - Projekt für die Veröffentlichung auf GitHub aufbereitet
+  - Speicherung mit JSON optimiert
+  - FTP-Zugriffsdaten ausgelagert
+  - Code- und Projektstruktur verbessert
+  - Updatefunktion verbessert
+
+V 1.2.1  -  27.07.2023
+- Bugfixes
+  - Kein Spielabsturz bei fehlender Internetverbindung
+  - Kanonenkugel nicht erst ab Schwarzpulver freigeschaltet
+  - Musik bei Programmabsturz manchmal nicht beendet
+  - Weitere Musikfehler durch andere Abspielart behoben
+  - Unsichtbare Buttons im Bau-Menü im Szenario
+  - Szenario-Button im Szenario nicht sichtbar
+  - Gebäude nicht mehr durch rechte Menüs hindurch öffne-/kopier-/zerstörbar
+- Design
+  - Szenario-Icon
+  - Steuerung: angezeigte Tasten manchmal fehlerhaft
+  - Grafik-Bug bei Nachricht an sich selbst
+  - Rechtschreibfehler bei Holzspänen
+- Anderes
+  - Maximale Welle: 30 → 45
+  - Überprüfung auf Updates bei Programmstart
+  - Aktuelle Zeit im Szenario angezeigt
+  - Spielpausierung bei 30 min afk
+  - Kohleminen durch Runen mit Schwarzpulverherstellungs-Boost verbessert
+  - Suchalgorithmus von Runen verbessert
+
+V 1.2.0  -  09.07.2023
+- Content
+  - Szenarien
+- Balance Changes
+  - Wahrscheinlichkeiten für Enchantments angepasst
+- Bugfixes
+  - Tutorial nicht durchspielbar
+  - Hotkeys bei Stadtbesichtigung nicht mehr nutzbar
+  - Handel Angebotserstellung: Lagerhaus-Ressourcen aktualisieren
+  - "Rune verzaubern"-Button klickbar, nachdem Lagerhaus letzte Rune weg liefert
+  - Hotkeys gedrückt halten → Lags
+- Design
+  - Alle Spieler in Rangliste angezeigt
+  - Ranglisten-Platzierungen sichtbar
+  - Anzeigefehler im Handel bei Sortierung mit Enter
+  - Einheitenverlust bei Kämpfen im Plural, wenn nötig
+- Anderes
+  - Angenommene Trades direkt bei Spielbeginn angezeigt
+  - Sand ab Produktion von Kohle freigeschaltet
+  - Zurück-Button im Handelsfenster
+
+V 1.1.0  -  05.07.2023
+- Content
+  - Städte anderer Spieler besuchen
+- Bugfixes
+  - regelmäßige Lags/Spielabstürze gefixt
+- Design
+  - Produktionszeit > 999s innerhalb des Bildschirms angezeigt
+  - Anzeigefehler bei Wellen mit mindestens 7 verschiedenen Einheiten
+  - Anzeigefehler im Lagerhaus/Handel bei Freischaltung von Ressourcen
+  - Anzeigefehler nach Absenden einer langen Nachricht
+  - Nachrichten blieben manchmal ungelesen
+  - Screenshot-Text über ESC-Ausgrauung
+  - Handel: "Du gibst", "Du bekommst" angezeigt, "..." unten, wenn scrollbar
+  - Umbenennung mythischer Gebäude zu Runengebäude
+- Anderes
+  - Warenlieferung weiter verbessert
+  - Nachrichten über die Rangliste schreibbar
+  - Zoom und Verschiebung der Karte wird gespeichert
+  - Lagerhäuser liefern höchstens 50 Sekunden
+  - Brennende Gebäude produzieren/transportieren nicht mehr
+  - Feuer brechen nur in produzierenden Gebäuden aus
+  - neuesten Handelsangebote oben angezeigt
+  - zuletzt verzauberte Runen oben angezeigt
+  - Rangliste nicht lokal gespeichert
+  - Einheitengebäude vor Produktion von Lagerfeuern angezeigt
+  - etwas längere Klicks gelten als "Klick" statt "Ziehen"
+  - Länge des Spielernamens auf 12 Zeichen beschränkt
+
+V 1.0.1  -  28.06.2023
+- Bugfixes
+  - Game-Crashes verringert
+  - Ausgewähltes Gebäude verfolgt Mauszeiger flüssiger
+  - Nagel doppelt im Bau-Menü
+  - Shiftclick auf Buttons → Aktionen dahinter ausgeführt
+  - "Rune verzaubern"-Button klickbar, obwohl Rune nicht vorhanden
+  - Ausgewähltes Gebäude und Screenshot-Text im Tutorial nicht mehr ausgegraut
+- Design
+  - Handel mit Runen: visueller Bug
+  - Grafik hat sich nach einem Fehler nicht mehr aktualisiert
+- Anderes
+  - Rangliste aktualisiert sich während des Spielens
+  - Handelsangebote können nur freigeschaltete Ressourcen beinhalten
+  - Nur Handelsangebote angezeigt, wenn alle benötigten Ressourcen freigeschaltet
+  - Esc im Pausemenü schließt dieses vorrangig
+
+V 1.0.0  -  27.06.2023
+- Release
